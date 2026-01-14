@@ -1,0 +1,9 @@
+Black soil crops: Cotton, Soybean
+Sandy soil crops: Groundnut, Watermelon
+Rainy season crops: Paddy, Maize
+Summer season crops: Groundnut, Millets
+
+Pest control tips:
+- Use neem-based pesticides
+- Avoid excessive chemical fertilizers
+- Monitor crops regularly
